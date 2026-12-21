@@ -26,6 +26,21 @@ The pass lane geometry was built using **PostGIS spatial SQL** and visualized in
 
 \---
 
+## Project and Decision-Support Perspective
+
+This project demonstrates more than dashboard construction. It starts with defining a way to capture match events consistently, then transforms those observations into structured data and interpretable performance views.
+
+**Capabilities demonstrated**
+- Designing a practical event-coding and data-collection workflow
+- Structuring raw observations for analysis
+- Using SQL and spatial data to examine performance patterns
+- Translating metrics into clear visual summaries
+- Recognising that analysis supports decisions but does not replace coaching judgement
+
+**Portfolio themes:** Problem solving · Research design · Performance analysis · Data-driven insights · Decision support · Technical execution
+
+---
+
 ## Dataset
 
 |Property|Value|
